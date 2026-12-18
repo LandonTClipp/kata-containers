@@ -10,10 +10,10 @@ import (
 	"math"
 	"testing"
 
-	ctrAnnotations "github.com/containerd/containerd/pkg/cri/annotations"
 	specs "github.com/opencontainers/runtime-spec/specs-go"
 	"github.com/stretchr/testify/assert"
 
+	ctrAnnotations "github.com/kata-containers/kata-containers/src/runtime/pkg/cri/annotations"
 	persistapi "github.com/kata-containers/kata-containers/src/runtime/virtcontainers/persist/api"
 	pb "github.com/kata-containers/kata-containers/src/runtime/virtcontainers/pkg/agent/protocols/grpc"
 	"github.com/kata-containers/kata-containers/src/runtime/virtcontainers/types"

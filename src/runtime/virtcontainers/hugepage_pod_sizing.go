@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"math"
 
-	ctrAnnotations "github.com/containerd/containerd/pkg/cri/annotations"
+	ctrAnnotations "github.com/kata-containers/kata-containers/src/runtime/pkg/cri/annotations"
 	resCtrl "github.com/kata-containers/kata-containers/src/runtime/pkg/resourcecontrol"
 	"github.com/kata-containers/kata-containers/src/runtime/virtcontainers/pkg/agent/protocols/grpc"
 	"github.com/kata-containers/kata-containers/src/runtime/virtcontainers/types"
